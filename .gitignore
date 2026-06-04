@@ -1,0 +1,8 @@
+data/
+backend/best_model.pth
+node_modules/
+.env
+__pycache__/
+*.pyc
+.netlify/
+.git-old/
