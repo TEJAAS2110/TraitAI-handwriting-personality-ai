@@ -1,5 +1,4 @@
 data/
-backend/best_model.pth
 node_modules/
 .env
 __pycache__/
